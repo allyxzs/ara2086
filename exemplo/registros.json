@@ -1,0 +1,92 @@
+{
+  "records": [
+    {
+      "site": "Canopy Ridge",
+      "sensor": "acoustic",
+      "species": "harpy eagle",
+      "count": 4,
+      "battery": 82,
+      "uptime": 96,
+      "edna_samples": 6,
+      "edna_positive": 5,
+      "threat": 7
+    },
+    {
+      "site": "Canopy Ridge",
+      "sensor": "camera",
+      "species": "jaguar",
+      "count": 3,
+      "battery": 64,
+      "uptime": 91,
+      "edna_samples": 4,
+      "edna_positive": 3,
+      "threat": 7
+    },
+    {
+      "site": "River Bend",
+      "sensor": "edna",
+      "species": "giant otter",
+      "count": 9,
+      "battery": 45,
+      "uptime": 88,
+      "edna_samples": 12,
+      "edna_positive": 10,
+      "threat": 6
+    },
+    {
+      "site": "River Bend",
+      "sensor": "acoustic",
+      "species": "howler monkey",
+      "count": 14,
+      "battery": 19,
+      "uptime": 73,
+      "edna_samples": 5,
+      "edna_positive": 4,
+      "threat": 6
+    },
+    {
+      "site": "Old Growth Plot",
+      "sensor": "camera",
+      "species": "ocelot",
+      "count": 5,
+      "battery": 77,
+      "uptime": 94,
+      "edna_samples": 3,
+      "edna_positive": 2,
+      "threat": 4
+    },
+    {
+      "site": "Old Growth Plot",
+      "sensor": "weather",
+      "species": "blue morpho",
+      "count": 11,
+      "battery": 88,
+      "uptime": 99,
+      "edna_samples": 2,
+      "edna_positive": 2,
+      "threat": 4
+    },
+    {
+      "site": "Edge Clearing",
+      "sensor": "acoustic",
+      "species": "toucan",
+      "count": 8,
+      "battery": 33,
+      "uptime": 81,
+      "edna_samples": 7,
+      "edna_positive": 4,
+      "threat": 9
+    },
+    {
+      "site": "Edge Clearing",
+      "sensor": "edna",
+      "species": "poison frog",
+      "count": 6,
+      "battery": 58,
+      "uptime": 90,
+      "edna_samples": 9,
+      "edna_positive": 7,
+      "threat": 9
+    }
+  ]
+}
